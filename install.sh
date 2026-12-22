@@ -3,7 +3,7 @@ pkg update -y && pkg install -y fastfetch figlet curl
 
 mkdir -p "$HOME/.ryztools"
 cp kali-logo.txt "$HOME/.ryztools/kali-logo.txt" 2>/dev/null || \
-curl -fsSL "https://raw.githubusercontent.com/${RYZ_REPO:-USER/ryztools}/main/kali-logo.txt" -o "$HOME/.ryztools/kali-logo.txt"
+curl -fsSL "https://raw.githubusercontent.com/${RYZ_REPO:-riazssrizss-gif/ryztools}/main/kali-logo.txt" -o "$HOME/.ryztools/kali-logo.txt"
 
 if [ ! -f "$HOME/.ryz-config" ]; then
 cat << 'CFG' > "$HOME/.ryz-config"
